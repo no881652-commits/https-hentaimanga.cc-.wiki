@@ -1,0 +1,4 @@
+I share trending Japanese and Korean manga! Feel free to check out the manga via my link—the site is completely clean and ad-free, so you can enjoy your reading without any interruptions. There’s a huge collection of popular Japanese and Korean titles that everyone is currently hooked on—all that’s missing is you!
+<img width="1279" height="1707" alt="dd45efa9717fb25e7a06495051d32fbf" src="https://github.com/user-attachments/assets/dbd4fcbd-cf2b-4dfd-bed3-ee78e8f33ed3" />
+<img width="1280" height="1707" alt="883e5ccb44cb2a947bb28fdfc1544ad6" src="https://github.com/user-attachments/assets/d36161bb-61fa-4a3c-b4fd-d8f925ade7bf" />
+**https://hentaimanga.cc**
